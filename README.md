@@ -12,3 +12,5 @@ Veille quotidienne des vulnérabilités critiques : impact, correctif, commandes
 | 11/11/2026 | [CVE-2026-124194](2026-11-11_CVE-2026-124194.md) | Microsoft Outlook | 6.5, exploitée |
 | 13/11/2026 | [CVE-2026-119618](2026-11-13_CVE-2026-119618.md) | Apache HTTP Server (mod_http2) | Critique |
 | 16/11/2026 | [CVE-2026-99288](2026-11-16_CVE-2026-99288.md) | Noyau Linux (TCP) | Importante, DoS à distance |
+| 03/12/2026 | [CVE-2026-136858](2026-12-03_CVE-2026-136858.md) | JetBrains TeamCity On-Premises | Critique |
+| 03/12/2026 | [CVE-2026-124827](2026-12-03_CVE-2026-124827.md) | Django (GeoDjango) | Haute |
